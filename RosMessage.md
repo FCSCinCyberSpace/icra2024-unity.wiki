@@ -1,0 +1,60 @@
+# ----- Under construction -----
+# ROS Messages
+
+# Conversation with Customer
+Describe the messages used to interact between the robot and the customer.
+
+### Message Definition
+```
+[interactive_customer_service/Conversation]
+string type
+string detail
+```
+The type is a fixed string. One of several different strings will be set.
+
+### Topic List
+|No | Topic Name                         | Direction  | Description |
+|:-:| ---------------------------------- |:----------:| ------------|
+| 1 | /interactive_customer_service/<br>message/customer     | Customer ⇒ Robot | Message from the customer to the robot. |
+| 2 | /interactive_customer_service/<br>message/robot | Robot ⇒ Customer | Message from the robot to the customer. |
+
+
+### Event List
+For details on events, please refer to the following table.
+
+|No | Event                | Direction   | type         | detail | Description |
+|:-:| ------------------- |:------:| --------------- | -------| ------------ |
+|  1 | Send Are_you_ready? | Customer ⇒ | "Are_you_ready?" | (blank) | This is sent at the start of the session and is sent periodically until I_am_ready is returned. |
+|  2 | Send I_am_ready | Robot ⇒ | "I_am_ready" | (blank) | Send when ready. |
+|  3 | Message from Customer |Customer ⇒ | "customer_message" | free text | Set a free speech text (e.g., "I want a canned coffee. <br>I think it was a kind of blue color, if I remember correctly.",<br>"Yes","No","I don't know") in the detail field. |
+|  4 | Message from Robot | Robot ⇒ | "robot_message" | free text | Set a free speech text (e.g., "There are two products. Is it 350 ml?") in the detail field.|
+|  5 | Take an item | Robot ⇒ | "Take_item" | product name | Send when you want to take the product from shelves. |
+|  6 | Failed to take an item | Customer ⇒ | "Failed_to_take" | "Item not found" | Sent when the product could not be taken. |
+|  7 | Give an item | Robot ⇒ | "Give_item" | (blank) | Send when you want to give the product to the customer. |
+|  8 | Failed to give an item | Customer ⇒ | "Failed_to_give" | "You have nothing" | Sent when the product could not be given. |
+|  9 | Succeeded the task | Customer ⇒ | "Task_succeeded" | (blank) | Sent when the task is successfully completed. |
+| 10 | Send Give_up | Robot ⇒ | "Give_up" | (blank) | Send when you want to give up the task. |
+| 11 | Give up | Customer ⇒ | "Task_failed"  | "Give_up" | Sent when the task is terminated incomplete due to "Give_up". |
+| 12 | Time is up | Customer ⇒ | "Task_failed" | "Time_is_up" | Sent when the task is terminated incomplete due to time expiration. |
+| 13 | All tasks finished | Customer ⇒ | "Mission_complete" | (blank) | Sent when all tasks have been completed. |
+
+**Note:** Customer ⇒: from the customer to the robot, Robot ⇒: from the robot to the customer
+
+
+# Robot Status
+Describe the message used to notify the robot's state.  
+This message is sent at regular intervals.
+
+### Message Definition
+```
+[interactive_customer_service/RobotStatus]
+string state
+string grasped_item
+```
+One of three states ("Standby", "InConversation", or "Moving") is set to the state.  
+The name of the item grasped by the robot is set in the grasped_item.
+
+### Topic List
+|No | Topic Name                         | Direction  | Description |
+|:-:| ---------------------------------- |:----------:| ------------|
+| 1 | /interactive_customer_service/<br>robot_status     | Customer ⇒ Robot | Sent the robot's status at regular intervals. |
