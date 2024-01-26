@@ -51,7 +51,7 @@ This message is sent at regular intervals.
 string state
 string grasped_item
 ```
-One of three states ("Standby", "InConversation", or "Moving") is set to the state.  
+One of three states ("standby", "in_conversation", or "moving") is set to the state.  
 The name of the item grasped by the robot is set in the grasped_item.
 
 ### Topic List
