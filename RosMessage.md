@@ -28,15 +28,20 @@ For details on events, please refer to the following table.
 |  2 | Send I_am_ready | Robot ⇒ | "I_am_ready" | (blank) | Send when ready. |
 |  3 | Message from Customer |Customer ⇒ | "customer_message" | free text | Set a free speech text (e.g., "I want a canned coffee. <br>I think it was a kind of blue color, if I remember correctly.",<br>"Yes","No","I don't know") in the detail field. |
 |  4 | Message from Robot | Robot ⇒ | "robot_message" | free text | Set a free speech text (e.g., "There are two products. Is it 350 ml?") in the detail field.|
-|  5 | Take an item | Robot ⇒ | "Take_item" | product name | Send when you want to take the product from shelves. |
-|  6 | Failed to take an item | Customer ⇒ | "Failed_to_take" | "Item not found" | Sent when the product could not be taken. |
-|  7 | Give an item | Robot ⇒ | "Give_item" | (blank) | Send when you want to give the product to the customer. |
-|  8 | Failed to give an item | Customer ⇒ | "Failed_to_give" | "You have nothing" | Sent when the product could not be given. |
-|  9 | Succeeded the task | Customer ⇒ | "Task_succeeded" | (blank) | Sent when the task is successfully completed. |
-| 10 | Send Give_up | Robot ⇒ | "Give_up" | (blank) | Send when you want to give up the task. |
-| 11 | Give up | Customer ⇒ | "Task_failed"  | "Give_up" | Sent when the task is terminated incomplete due to "Give_up". |
+|  5 | Robot message succeeded | Customer ⇒ | "robot_message_succeeded" | (robot message) | Sent when the message is accepted. |
+|  5 | Robot message failed | Customer ⇒ | "robot_message_failed" | "Bad timing:(robot message)" | Sent when the robot sent a message at a bad timing. |
+|  6 | Take an item | Robot ⇒ | "take_item" | product name | Send when you want to take the product from shelves. |
+|  7 | Take item succeeded | Customer ⇒ | "take_item_succeeded" | (product name) | Sent when the message is accepted. |
+|  7 | Take item failed | Customer ⇒ | "take_item_failed" | "Bad timing:(product name)"<br>or<br>"Item not found:(product name)" | Sent when the product could not be taken. |
+|  8 | Give an item | Robot ⇒ | "give_item" | (blank) | Send when you want to give the product to the customer. |
+|  9 | Give item succeeded | Customer ⇒ | "give_item_succeeded" | (blank) | Sent when the message is accepted. |
+|  9 | Give item failed | Customer ⇒ | "give_item_failed" | "Bad timing"<br>or<br>"You have nothing" | Sent when the product could not be given. |
+| 10 | Succeeded the task | Customer ⇒ | "Task_succeeded" | (blank) | Sent when the task is successfully completed. |
+| 11 | Failed the task | Customer ⇒ | "Task_failed" | "Wrong product" | Sent when the wrong product is placed. |
 | 12 | Time is up | Customer ⇒ | "Task_failed" | "Time_is_up" | Sent when the task is terminated incomplete due to time expiration. |
 | 13 | All tasks finished | Customer ⇒ | "Mission_complete" | (blank) | Sent when all tasks have been completed. |
+| 14 | Send Give_up | Robot ⇒ | "Give_up" | (blank) | Send when you want to give up the task. |
+| 15 | Give up | Customer ⇒ | "Task_failed"  | "Give_up" | Sent when the task is terminated incomplete due to "Give_up". |
 
 **Note:** Customer ⇒: from the customer to the robot, Robot ⇒: from the robot to the customer
 
@@ -49,9 +54,11 @@ This message is sent at regular intervals.
 ```
 [interactive_customer_service/RobotStatus]
 string state
+bool   speaking
 string grasped_item
 ```
 One of three states ("standby", "in_conversation", or "moving") is set to the state.  
+The speaking is true when either the robot or the customer is speaking.  
 The name of the item grasped by the robot is set in the grasped_item.
 
 ### Topic List
