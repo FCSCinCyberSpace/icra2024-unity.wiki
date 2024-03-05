@@ -2,7 +2,7 @@
 # ROS Messages
 
 # Conversation with Customer
-Describe the messages used to interact between the robot and the customer.
+Messages used to interact between the robot and the customer.
 
 ### Message Definition
 ```
@@ -46,8 +46,22 @@ For details on events, please refer to the following table.
 **Note:** Customer ⇒: from the customer to the robot, Robot ⇒: from the robot to the customer
 
 
+# Image presented by Customer
+Messages to send an image presented by the customer.  
+After task start, the image sent once, but not always.  
+
+### Message Definition
+Use [sensor_msgs/Image]. See below.  
+https://docs.ros.org/en/noetic/api/sensor_msgs/html/msg/Image.html
+
+### Topic List
+|No | Topic Name                         | Direction  | Description |
+|:-:| ---------------------------------- |:----------:| ------------|
+| 1 | /interactive_customer_service/<br>/customer_image     | Customer ⇒ Robot | Sent only once after the task starts. |
+
+
 # Robot Status
-Describe the message used to notify the robot's state.  
+Messages used to notify the robot's state.  
 This message is sent at regular intervals.
 
 ### Message Definition
