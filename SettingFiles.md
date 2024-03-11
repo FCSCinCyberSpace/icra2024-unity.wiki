@@ -74,3 +74,10 @@ The items in the file are as follows.
 | 1 | message    | "Please get a chipstar." | Instruction message from the customer. |
 | 2 | hasImage   | true                     | True if an image will be sent when sending instruction message, or false if not. |
 | 3 | targetName | "chipstar_consomme-2000" | A product that customer want. |
+
+
+# TaskImageXX.jpg
+
+The image that the customer sends (shows) to the robot.  
+If hasImage in TaskInfoXX.json is true, an image must be prepared.  
+For example, if hasImage in TaskInfo02.json is true, then TaskImage02.jpg must be prepared.
