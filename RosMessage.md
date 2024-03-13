@@ -1,4 +1,3 @@
-# ----- Under construction -----
 # ROS Messages
 
 # Conversation with Customer
