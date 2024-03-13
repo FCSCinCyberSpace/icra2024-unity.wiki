@@ -1,6 +1,24 @@
-Welcome to the icra2024-unity wiki!
+# Interactive Customer Service
+
+This wiki pages describe one of the competition tasks, 'Interactive Customer Service'.
 
 ![CommunicationImage](./images/CommunicationImage.png)
 
-# ROS Message Specification
-The Robot Operating System (ROS) message specification page is [[here|RosMessage]].
+The application of the interactive customer service runs on Windows. This application has been created in Unity.  
+The competitors will create a robot controller in ROS.  
+On the Ubuntu computer, the rosbridge server and the robot controller created by the competitor are executed.
+
+Basically, the interactive customer service and the robot controller communicate by sending and receiving text messages.  
+However, the interactive customer service may also send an image to the robot controller.
+
+The robot controller controls the robot avatar by sending text messages.   
+The interactive customer service also sends the robot status to the robot controller at regular intervals.
+
+Please see another pages for details.
+
+## Detail Pages
+
+- [Task Flow](TaskFlow)
+- [Screen](Screen)
+- [ROS Message](RosMessage)
+- [Setting Files](SettingFiles)

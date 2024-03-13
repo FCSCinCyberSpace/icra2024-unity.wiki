@@ -4,7 +4,7 @@
 The team name, session number, time remaining, robot status, and speech contents are displayed.
 
 1. Score Panel  
-The score for the current task and the total score for all tasks are displayed.
+The score for the current session and the total score for all sessions are displayed.
 
 1. Customer Panel  
 Three buttons labeled [Yes], [No], and [I don't know] are displayed, and the customer uses them to respond to the robot.

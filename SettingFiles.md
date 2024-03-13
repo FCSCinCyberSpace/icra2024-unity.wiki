@@ -48,7 +48,7 @@ Config file containing basic information about the competition.
 # IcsScore.txt
 
 IcsScore.txt is a file recording the score output by the Interactive Customer Service program.  
-This file records the score for the first task on the first line and the score for the second task on the second line.
+This file records the score for the first session on the first line and the score for the second session on the second line.
 
 An example of the IcsScore.txt is as follows.
 
