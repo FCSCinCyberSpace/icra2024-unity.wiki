@@ -1,5 +1,7 @@
 ![Screen](./images/InteractiveCustomerServiceScreen.png)
 
+This page describes the screen of the Interactive Customer Service application.
+
 1. Main Panel  
 The team name, session number, time remaining, robot status, and speech contents are displayed.
 
