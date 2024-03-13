@@ -4,8 +4,8 @@ This wiki pages describe one of the competition tasks, 'Interactive Customer Ser
 
 ![CommunicationImage](./images/CommunicationImage.png)
 
-The application of the interactive customer service runs on Windows. This application has been created in Unity.  
-The competitors will create a robot controller in ROS.  
+The application of the interactive customer service runs on Windows. This application has been created in [Unity](https://unity.com/) and is based on [SIGVerse](https://github.com/SIGVerse/sigverse_unity_project/wiki).  
+Competitors must create a robot controller in ROS.  
 On the Ubuntu computer, the rosbridge server and the robot controller created by the competitor are executed.
 
 Basically, the interactive customer service and the robot controller communicate by sending and receiving text messages.  
