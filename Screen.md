@@ -1,0 +1,13 @@
+![Screen](./images/InteractiveCustomerServiceScreen.png)
+
+1. Main Panel  
+The team name, session number, time remaining, robot status, and speech contents are displayed.
+
+1. Score Panel  
+The score for the current task and the total score for all tasks are displayed.
+
+1. Customer Panel  
+Three buttons labeled [Yes], [No], and [I don't know] are displayed, and the customer uses them to respond to the robot.
+
+1. Image Panel  
+This is the image that the customer shows to the robot. If a task has no image, nothing is displayed.
