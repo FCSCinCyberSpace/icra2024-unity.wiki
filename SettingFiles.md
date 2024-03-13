@@ -1,3 +1,5 @@
+This page describes the specifications of the configuration file for Interactive Customer Service.
+
 A list of the settings file is as follows:
 1. SIGVerseConfig / InteractiveCustomerService / IcsConfig.json
 1. SIGVerseConfig / InteractiveCustomerService / IcsScore.txt
