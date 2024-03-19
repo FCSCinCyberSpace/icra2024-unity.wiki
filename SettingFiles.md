@@ -17,7 +17,7 @@ Config file containing basic information about the competition.
 <table>
 <tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
 <tr>
-  <td><center> 1 </center></td><td> teamName </td><td> string </td><td> Inter@ctiveCustomerService </td>
+  <td align="center"> 1 </td><td> teamName </td><td> string </td><td> Inter@ctiveCustomerService </td>
   <td> Team Name </td>
 </tr>
 <tr>
