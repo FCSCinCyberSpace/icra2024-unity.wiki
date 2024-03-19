@@ -11,5 +11,11 @@ The score for the current session and the total score for all sessions are displ
 1. Customer Panel  
 Three buttons labeled [Yes], [No], and [I don't know] are displayed, and the customer uses them to respond to the robot.
 
-1. Image Panel  
+1. Image Shown by Customer  
 This is the image that the customer shows to the robot. If a task has no image, nothing is displayed.
+
+1. Correct Item  
+A product that the customer wants.
+
+1. Grasped Item  
+An item grasped by the robot.
