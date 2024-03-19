@@ -17,31 +17,31 @@ Config file containing basic information about the competition.
 <table>
 <tr><th> No </th><th> Name </th><th> Type </th><th> Example </th><th> Description </th></tr>
 <tr>
-  <td> 1 </td><td> teamName </td><td> string </td><td> Inter@ctiveCustomerService </td>
+  <td><center> 1 </center></td><td> teamName </td><td> string </td><td> Inter@ctiveCustomerService </td>
   <td> Team Name </td>
 </tr>
 <tr>
-  <td> 2 </td><td> sessionTimeLimit </td><td> int </td><td> 300 </td>
+  <td><center> 2 </center></td><td> sessionTimeLimit </td><td> int </td><td> 300 </td>
   <td> Time limit of each session </td>
 </tr>
 <tr>
-  <td> 3 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
+  <td><center> 3 </center></td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
   <td> Max number of the trials </td>
 </tr>
 <tr>
-  <td> 4 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
+  <td><center> 4 </center></td><td> isScoreFileRead </td><td> bool </td><td> false </td>
   <td> It is for recovery in case of some failure. <br>
   <strong>true:</strong> Start from the continuation of the score file. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
-  <td> 5 </td><td> playbackType </td><td> int </td><td> 0 </td>
+  <td><center> 5 </center></td><td> playbackType </td><td> int </td><td> 0 </td>
   <td> <s>Playback mode <br>
   <strong>1:</strong> Record motions of scene objects. <br>
   <strong>2:</strong> Play the recorded motions. It is debug mode.</s></td>
 </tr>
 <tr>
-  <td> 6 </td><td> bgmVolume </td><td> float </td><td> 0.01 </td>
+  <td><center> 6 </center></td><td> bgmVolume </td><td> float </td><td> 0.01 </td>
   <td> BGM Volume. (between 0 and 1)</td>
 </tr>
 </table>
