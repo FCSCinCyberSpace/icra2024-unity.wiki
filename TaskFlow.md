@@ -1,4 +1,5 @@
 # Task Flow
+![CommunicationImage](./images/CommunicationImage.png)
 
 The basic flow of sending and receiving messages is as follows.
 
