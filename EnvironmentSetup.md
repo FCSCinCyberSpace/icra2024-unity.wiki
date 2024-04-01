@@ -20,7 +20,7 @@ The general flow is described below.
    3. Build the Unity project
 3. Setup
    1. Connect Windows PC and Ubuntu PC using a switching hub, etc.
-   2. Modify [config files]((SettingFiles))
+   2. Modify [config files](SettingFiles)
 4. Run  
    1. Run the sample ROS application
    2. Run the Unity application
