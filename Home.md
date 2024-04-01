@@ -20,5 +20,6 @@ Please see another pages for details.
 
 - [Screen](Screen)
 - [Task Flow](TaskFlow)
+- [Environment Setup](EnvironmentSetup)
 - [ROS Message](RosMessage)
 - [Setting Files](SettingFiles)
