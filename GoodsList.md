@@ -1,6 +1,6 @@
 # Goods List
 
-Sample images of goods can be downloaded by cloning this wiki.
+Images of goods can be downloaded by cloning this wiki.
 
 <img src="./images/goods/pan_meat-1000.png" width="100" alt="pan_meat-1000" title="1: pan_meat-1000">
 <img src="./images/goods/pepper_steak-1000.png" width="100" alt="pepper_steak-1000" title="2: pepper_steak-1000">
