@@ -46,6 +46,7 @@ Then, a judgment is made on whether the product is correct or not.
 - The robot can also send the next message to the customer without waiting for a reply from the customer.  
 However, the next message cannot be sent until the first message has been spoken.
 - The robot can also ask the customer questions after taking an item from the shelf.
+- The robot can also take another item off the shelf when it is holding an item.
 - If the task ends (successfully or failed): If all sessions have not been finished, the customer sends a **"Task_succeeded "** or **"Task_failed "** message to the robot to start the next session.  
 If all sessions are finished, the customer sends a **"Mission_complete"** message.
 - If the time limit has passed: The customer sends the **"Task_failed"** message to the robot.
