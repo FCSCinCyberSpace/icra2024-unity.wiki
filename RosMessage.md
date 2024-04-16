@@ -29,7 +29,7 @@ For details on events, please refer to the following table.
 |  4 | Message from Robot | Robot ⇒ | "robot_message" | free text | Set a free speech text (e.g., "There are two products. Is it 350 ml?") in the detail field.|
 |  5 | Robot message succeeded | Customer ⇒ | "robot_message_succeeded" | (robot message) | Sent when the message is accepted. |
 |  6 | Robot message failed | Customer ⇒ | "robot_message_failed" | "Bad timing:(robot message)" | Sent when the robot sent a message at a bad timing. |
-|  7 | Take an item | Robot ⇒ | "take_item" | product name | Send when you want to take the product from shelves. The robot can also take another item off the shelf when it is holding an item. |
+|  7 | Take an item | Robot ⇒ | "take_item" | product name | Send when you want to take the product from shelves.<br> The robot can also take another item off the shelf when it is holding an item. |
 |  8 | Take item succeeded | Customer ⇒ | "take_item_succeeded" | (product name) | Sent when the message is accepted. |
 |  9 | Take item failed | Customer ⇒ | "take_item_failed" | "Bad timing:(product name)"<br>or<br>"Item not found:(product name)" | Sent when the product could not be taken. |
 | 10 | Give an item | Robot ⇒ | "give_item" | (blank) | Send when you want to give the product to the customer. |
