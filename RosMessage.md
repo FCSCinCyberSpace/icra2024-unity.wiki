@@ -71,6 +71,10 @@ bool   speaking
 string grasped_item
 ```
 One of three states ("standby", "in_conversation", or "moving") is set to the state.  
+* "standby": until the robot returns I_am_ready.
+* "in_conversation": the robot is in front of the customer.
+* "moving": the robot is moving.
+
 The speaking is true when either the robot or the customer is speaking.  
 The name of the item grasped by the robot is set in the grasped_item.
 
