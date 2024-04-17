@@ -1,5 +1,9 @@
 # Goods List
 
+The 3D models are located in the following two folders in the Unity project.
+- Assets/ConvenienceStoreModels/Goods/20221028/Prefabs
+- Assets/ConvenienceStoreModels/Goods/20230628/Prefabs
+
 This images of goods can be downloaded by cloning this wiki.
 
 <img src="./images/goods/pan_meat-1000.png" width="100" alt="pan_meat-1000" title="1: pan_meat-1000">
