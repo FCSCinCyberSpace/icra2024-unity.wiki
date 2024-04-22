@@ -59,6 +59,7 @@ An example of the IcsScore.txt is as follows.
 18
 0
 8
+
 ```
 
 If isScoreFileUsed in IcsConfig.json is **true**, this file is used to start subsequent tasks.
